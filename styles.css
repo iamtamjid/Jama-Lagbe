@@ -1,0 +1,335 @@
+/* General styles */
+html, body {
+    height: 100%; /* Ensure body takes full height */
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    box-sizing: border-box;
+}
+
+/* Wrapper to hold all content and footer */
+.wrapper {
+    min-height: 100%; /* Take up full viewport height */
+    display: flex;
+    flex-direction: column; /* Align content in a column */
+}
+
+/* Main content should flex to fill available space */
+.main-content {
+    flex: 1;
+    padding-bottom: 40px; /* Ensure content doesn't overlap the footer */
+}
+
+/* Header styles */
+header {
+    background-color: #e9eaec00;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    padding-left: 80px;
+}
+
+/* Navigation Bar */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding-right: 80px;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    display: block; /* Makes the entire area clickable */
+    transition: background-color 0.3s, color 0.3s; /* Smooth hover effects */
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #b0c4de;
+    color: white;
+    border-radius: 10px;
+}
+
+/* Hero section */
+.hero {
+    background-color: #b0c4de;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+/* Container for products */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.2em;
+    color: #333;
+}
+
+/* Product List */
+.product-list {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 300px;
+    margin-bottom: 30px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 100%;
+    border-bottom: 1px solid #ddd;
+    border-radius: 8px 8px 0 0;
+}
+
+.product-details {
+    padding: 15px;
+}
+
+.product-details h3 {
+    margin: 10px 0;
+    color: #333;
+}
+
+.product-details p {
+    color: #666;
+}
+
+.borrow-button {
+    display: inline-block;
+    background-color: #b0c4de3a;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.borrow-button:hover {
+    background-color: #b0c4de;
+}
+
+/* Cart Styles */
+.cart {
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cart table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cart th {
+    text-align: left;
+    padding: 10px;
+    color: #fff;
+    background-color: #fb774b;
+}
+
+.cart td {
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart td img {
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+}
+
+.cart td input {
+    width: 40px;
+    height: 36px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.cart .remove-btn {
+    color: #fb774b;
+    text-decoration: none;
+    font-size: 14px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Cart Total */
+.cart-total {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.cart-total table {
+    width: 100%;
+    max-width: 300px;
+    border-top: 3px solid #fb774b;
+}
+
+.cart-total td:last-child {
+    text-align: right;
+}
+
+/* Checkout Button */
+.checkout-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.checkout-btn {
+    background-color: #fb774b;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    width: 100%;
+    bottom: 0;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-content p {
+    margin: 0;
+    font-size: 1em;
+}
+
+.footer-links {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px 0 0;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-links li {
+    margin: 0 15px;
+}
+
+.footer-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.footer-links li a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */    
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column; /* Stack navigation links */
+        padding-right: 0; /* Remove padding */
+    }
+
+    .product-list {
+        flex-direction: column; /* Stack products vertically */
+        align-items: center; /* Center align products */
+    }
+
+    .product-card {
+        width: 90%; /* Make product cards wider on mobile */
+        margin: 10px 0; /* Add margin between cards */
+    }
+
+    header {
+        flex-direction: column; /* Stack header items vertically */
+        align-items: flex-start; /* Align items to the left */
+    }
+
+    .logo img {
+        padding-left: 20px; /* Reduce logo padding on smaller screens */
+    }
+}
+
+
+
+/* Checkout Form Styles */
+#checkout-form .checkout-small-element {
+    display: inline-block;
+    width: 48%; /* Makes it inline for smaller elements */
+    margin: 10px auto;
+}
+
+#checkout-form .checkout-large-element {
+    width: 95%; /* Larger elements take almost full width */
+    margin-bottom: 15px;
+}
+
+#checkout-form .checkout-btn-container {
+    margin: 10px;
+    text-align: right;
+    margin-right: 40px; /* Align button to the right */
+}
+
+#checkout-form #checkout-btn {
+    color: #fff; /* White text */
+    background-color: #fb774b; /* Orange background */
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+#checkout-form #checkout-btn:hover {
+    background-color: #f85b2a; /* Darker orange on hover */
+}
+
+
